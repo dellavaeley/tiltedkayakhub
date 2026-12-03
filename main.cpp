@@ -39,20 +39,38 @@ void sum_range() {
     (void)acc;
 }
 
+void divisor_count() {
+    int n = 36;
+    int count = 0;
+    for (int d = 1; d <= n; ++d) {
+        if (n % d == 0) count += 1;
+    }
+    (void)count;
+}
+
+void sum_pair() {
+    int left = 3;
+    int right = 9;
+    int total = left + right;
+    (void)total;
+}
+
 extern "C" int sable_harbor();
-extern "C" void lucid_prism();
-extern "C" void calm_lantern();
-extern "C" void frost_signal();
-extern "C" void misty_fjord();
+extern "C" void cedar_thorn();
+extern "C" void subtle_thorn();
+extern "C" void lucid_crescent();
+extern "C" void eager_prism();
 
 int main() {
     is_palindrome();
     parity_count();
     text_contains();
     sum_range();
-    lucid_prism();
-    calm_lantern();
-    frost_signal();
-    misty_fjord();
+    divisor_count();
+    sum_pair();
+    cedar_thorn();
+    subtle_thorn();
+    lucid_crescent();
+    eager_prism();
     return sable_harbor();
 }
